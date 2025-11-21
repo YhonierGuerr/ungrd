@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Clientes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+
+    <h1>Gestión de Clientes</h1>
+
+    <form id="formCliente">
+        <input type="hidden" id="id">
+
+        <label>Nombre:</label>
+        <input type="text" id="nombre" required>
+
+        <label>Correo:</label>
+        <input type="email" id="correo" required>
+
+        <label>Teléfono:</label>
+        <input type="text" id="telefono">
+
+        <button type="submit">Guardar</button>
+    </form>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th><th>Nombre</th><th>Correo</th><th>Teléfono</th><th>Acciones</th>
+            </tr>
+        </thead>
+        <tbody id="tablaClientes"></tbody>
+    </table>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
